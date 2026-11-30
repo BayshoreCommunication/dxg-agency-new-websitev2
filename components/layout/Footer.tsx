@@ -20,7 +20,7 @@ const whyDXG = [
   { label: "How We Work", href: "/our-process" },
   { label: "Problems We Solve", href: "/services" },
   { label: "The DXG Difference", href: "/why-dxg" },
-  { label: "Experiences We've Created", href: "/experiences-created" },
+  // { label: "Experiences We've Created", href: "/experiences-created" },
 ];
 
 const legal = [
